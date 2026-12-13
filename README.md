@@ -1,2 +1,18 @@
-# lab-handy-attic
-building parsers with grpc. self-hosting everything.
+# handy-attic
+
+where i keep my schedulers experiments.
+
+## stack
+
+`postgres`, `typescript`, `zig`
+
+## layout
+
+- `tools/` — drafts
+- `docs/` — notes
+
+## todo
+
+- [x] first release
+- [x] refactor
+
